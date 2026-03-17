@@ -1,0 +1,25 @@
+{
+    "llm": {
+        "api_key": "请在此填入你的 API Key",
+        "model_name": "qwen-max",
+        "provider": "通义千问 (DashScope)"
+    },
+    "resume": {
+        "name": "你的姓名",
+        "age": 25,
+        "phone": "",
+        "email": "your_email@example.com",
+        "location": "你的城市（例：广州）",
+        "education": "本科",
+        "school": "你的院校名称",
+        "major": "你的专业名称",
+        "graduation_year": 2024,
+        "work_years": 2,
+        "skills": "Python, 技能2, 技能3（多个技能用逗号分隔）",
+        "self_evaluation": "在此填写你的自我评价"
+    },
+    "search": {
+        "cities": "北京, 上海, 广州, 深圳",
+        "keywords": "Python开发, 自动化工程师"
+    }
+}

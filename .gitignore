@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.env.*
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE and Editor folders
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+
+# ========== 敏感配置文件（含 API Key 或个人信息，绝不上传）==========
+# 用户的真实配置文件（含 API Key、个人简历信息等）
+config/user_defaults.json
+# 如有另一份本地配置，也排除
+config/user_settings.json
+# .env 密钥文件（已在上方 Environments 部分覆盖，此处注明用途）
+# .env  <-- 已包含
+
+# ========== 运行时生成的数据文件 ==========
+# 数据库文件（含投递记录等运行数据）
+job_agent.db
+*.db
+# 日志目录
+logs/
+# 分析报告输出文件
+analytics_report.json
+analytics_data.json
+
+# ========== 打包构建产物 ==========
+dist/
+build/
+*.spec
+
+# ========== 数据文件 ==========
+*.csv
+*.xlsx
+
+# ========== OS 生成文件 ==========
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

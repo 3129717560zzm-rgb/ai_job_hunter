@@ -1,0 +1,26 @@
+# LLM Providers
+dashscope>=1.14.0
+openai>=1.0.0
+
+# GUI
+PyQt5>=5.15.0
+PyQt5-Qt5>=5.15.0
+
+# Crawler - Boss 直聘 (DrissionPage 核心引擎)
+DrissionPage>=4.0.0
+
+# Crawler - 其他平台 (Playwright)
+playwright>=1.40.0
+
+# Image Processing (简历解析)
+Pillow>=10.0.0
+
+# Utilities
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# HTTP
+httpx>=0.25.0
+aiohttp>=3.9.0
+
+
